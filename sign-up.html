@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Log-in System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Reuse palette from style.css */
+        .auth-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--accent-2) 0%, var(--accent) 100%);
+            padding: 20px;
+        }
+
+        .auth-card {
+            background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(3,7,18,0.6);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .auth-header{ text-align:center;margin-bottom:30px }
+        .auth-header h1{color:var(--text);font-size:2rem;margin-bottom:10px}
+        .auth-header p{color:var(--muted);font-size:1rem}
+
+        .form-group{margin-bottom:20px}
+        .form-group label{display:block;margin-bottom:8px;color:var(--text);font-weight:600}
+        .form-group input{width:100%;padding:12px 16px;border:1px solid var(--glass-strong);border-radius:8px;background:transparent;color:var(--text);font-size:1rem}
+        .form-group input:focus{outline:none;border-color:var(--accent)}
+
+        .password-requirements{font-size:0.8rem;color:var(--muted);margin-top:5px}
+        .terms{display:flex;align-items:center;gap:8px;margin-bottom:20px}
+        .terms label{font-size:0.9rem;color:var(--muted)}
+        .terms a{color:var(--accent);text-decoration:none}
+        .terms a:hover{text-decoration:underline}
+
+        .auth-button{width:100%;padding:14px;background:linear-gradient(90deg,var(--accent-2),var(--accent));color:#fff;border:none;border-radius:8px;font-size:1rem;font-weight:600;cursor:pointer}
+        .auth-button:hover{filter:brightness(1.03)}
+
+        .auth-footer{text-align:center;margin-top:20px;color:var(--muted)}
+        .auth-footer a{color:var(--accent);text-decoration:none;font-weight:600}
+        .auth-footer a:hover{text-decoration:underline}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Log-in System</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="login.html" class="nav-link">Login</a>
+                <a href="sign-up.html" class="nav-link active">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>Create Account</h1>
+                <p>Join us today and get started</p>
+            </div>
+            
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create a password" required>
+                    <p class="password-requirements">Must be at least 8 characters with numbers and symbols</p>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                </div>
+                
+                <label class="terms">
+                    <input type="checkbox" name="terms" required>
+                    <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+                </label>
+                
+                <button type="submit" class="auth-button">Create Account</button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Already have an account? <a href="login.html">Sign in here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
